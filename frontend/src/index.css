@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.precio {
+  font-weight: bold;
+  color: #1a7f4b;
+  font-size: 1.2rem;
+}
+.detalle {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 700px;
+}
+
+.detalle ul {
+  padding-left: 1.2rem;
+  line-height: 1.8;
+}
+.encabezado {
+  background: #103454;
+  padding: 1rem 2rem;
+}
+
+.encabezado a {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.aviso {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
