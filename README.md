@@ -38,4 +38,4 @@ npm run dev
 Backend con Docker:
 
 docker build -t tiendasimple-backend ./backend
-docker run -p 3001:3000 tiendasimple-backend
+docker run -p 3000:3000 tiendasimple-backend
